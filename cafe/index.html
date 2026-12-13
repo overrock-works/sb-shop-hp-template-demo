@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!--
+    小さなお店の1ページHPテンプレート（カフェデザイン）
+    ------------------------------------------------------------
+    ・「ここを書き換え」と書いてあるコメントの近くが、編集するところです。
+    ・店名、住所、電話番号、メニュー、価格は、すべて架空のサンプルです。
+    ・< と > で囲まれた部分（タグ）は消さず、そのあいだの文字だけを書き換えてください。
+    ・保存するときの文字コードは UTF-8 にしてください。
+    ・くわしい手順は、同梱の「はじめにお読みください.txt」と README.md にあります。
+  -->
+
+  <!-- ▼ ここを書き換え：ブラウザのタブと検索結果に出る題名（店名｜業種（場所）の形がおすすめ） -->
+  <title>SAMPLE COFFEE｜自家焙煎の喫茶店（見本駅から徒歩5分）</title>
+  <!-- ▼ ここを書き換え：検索結果に出る説明文。120字前後が目安 -->
+  <meta name="description" content="見本駅から徒歩5分、自家焙煎の喫茶店 SAMPLE COFFEE。ブレンドコーヒーとトースト、季節のケーキ。営業時間、メニュー、アクセス、お問い合わせはこちら。">
+  <meta name="theme-color" content="#f7f1e7">
+  <meta name="color-scheme" content="light">
+  <meta name="format-detection" content="telephone=no">
+
+  <!--
+    ▼ SNSでシェアされたときの表示（OGP）
+    公開するときは、下の https://example.com/ を、自分のサイトのアドレスに書き換えてください。
+    （og:url、og:image、twitter:image、canonical、構造化データの url と image）
+  -->
+  <meta property="og:site_name" content="SAMPLE COFFEE">
+  <meta property="og:title" content="SAMPLE COFFEE｜自家焙煎の喫茶店（見本駅から徒歩5分）">
+  <meta property="og:description" content="見本駅から徒歩5分、自家焙煎の喫茶店 SAMPLE COFFEE。ブレンドコーヒーとトースト、季節のケーキ。営業時間、メニュー、アクセス、お問い合わせはこちら。">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:url" content="https://overrock-works.github.io/sb-shop-hp-template-demo/cafe/">
+  <meta property="og:image" content="https://overrock-works.github.io/sb-shop-hp-template-demo/cafe/images/ogp.png">
+  <meta property="og:image:alt" content="SAMPLE COFFEE のイメージ画像">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="SAMPLE COFFEE｜自家焙煎の喫茶店（見本駅から徒歩5分）">
+  <meta name="twitter:description" content="見本駅から徒歩5分、自家焙煎の喫茶店 SAMPLE COFFEE。ブレンドコーヒーとトースト、季節のケーキ。営業時間、メニュー、アクセス、お問い合わせはこちら。">
+  <meta name="twitter:image" content="https://overrock-works.github.io/sb-shop-hp-template-demo/cafe/images/ogp.png">
+  <link rel="canonical" href="https://overrock-works.github.io/sb-shop-hp-template-demo/cafe/">
+  <meta name="robots" content="noindex">
+
+  <!--
+    ▼ 検索エンジン向けのお店の情報（構造化データ）
+    画面に書いた内容と同じになるように、name（店名）、telephone（電話番号）、address（住所）、
+    openingHoursSpecification（営業日と時間。曜日は英語のまま）を書き換えてください。
+    よく分からなければ、この <script> から </script> までを丸ごと消しても、ページの表示には影響しません。
+  -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CafeOrCoffeeShop",
+    "name": "SAMPLE COFFEE",
+    "description": "見本駅から徒歩5分、自家焙煎の喫茶店 SAMPLE COFFEE。ブレンドコーヒーとトースト、季節のケーキ。営業時間、メニュー、アクセス、お問い合わせはこちら。",
+    "url": "https://example.com/",
+    "image": "https://example.com/images/ogp.png",
+    "telephone": "000-0000-0000",
+    "priceRange": "¥500〜¥1,500",
+    "address": {
+      "@type": "PostalAddress",
+      "postalCode": "000-0000",
+      "addressRegion": "〇〇県",
+      "addressLocality": "〇〇市",
+      "streetAddress": "サンプル町1-2-3 見本ビル1階",
+      "addressCountry": "JP"
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Thursday",
+          "Friday"
+        ],
+        "opens": "08:00",
+        "closes": "18:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Saturday",
+          "Sunday"
+        ],
+        "opens": "09:00",
+        "closes": "19:00"
+      }
+    ],
+    "sameAs": [
+      "https://www.instagram.com/example/"
+    ]
+  }
+  </script>
+
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <!-- Google Fonts（書体）の読み込み。使わないときは、この3行を消してください。端末の書体で表示されます -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&amp;family=Zen+Maru+Gothic:wght@500;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <!-- デモ用の帯（デモ表示）。商品版にはありません -->
+  <style>
+    .demo-banner{box-sizing:border-box;margin:0;padding:8px 16px;background:#2b2b2b;color:#fff;font-family:"Noto Sans JP","Hiragino Sans","Yu Gothic","Meiryo",sans-serif;font-size:13px;line-height:1.6;text-align:center;letter-spacing:.02em;border-bottom:2px solid #f0b36a}
+    .demo-banner strong{display:inline-block;margin-right:.6em;padding:0 .6em;border-radius:3px;background:#f0b36a;color:#2b2b2b;font-weight:700;white-space:nowrap}
+    @media (max-width:479px){.demo-banner{font-size:12px;padding:6px 12px}}
+  </style>
+</head>
+<body id="top">
+  <div class="demo-banner" role="note" style="box-sizing:border-box;margin:0;padding:8px 16px;background:#2b2b2b;color:#fff;font-size:13px;line-height:1.6;text-align:center;border-bottom:2px solid #f0b36a"><strong style="display:inline-block;margin-right:.6em;padding:0 .6em;border-radius:3px;background:#f0b36a;color:#2b2b2b">デモ表示</strong>これは「小さなお店の1ページHP<span style="white-space:nowrap">テンプレート</span>」の見本です。掲載中の店名・住所・電話番号は架空です</div>
+  <a class="skip-link" href="#main">本文へスキップ</a>
+
+  <!-- ===== ヘッダー（店名とページ内リンク） ===== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <!-- ▼ ここを書き換え：店名と、その下の小さな説明 -->
+      <a class="brand" href="#top">
+        <span class="brand-name">SAMPLE COFFEE</span>
+        <span class="brand-type">自家焙煎の喫茶店</span>
+      </a>
+      <nav class="site-nav" aria-label="ページ内">
+        <!-- ページ内のリンク。使わないセクションを消したら、ここの行も消してください -->
+        <ul>
+          <li><a href="#points">こだわり</a></li>
+          <li><a href="#menu">メニュー</a></li>
+          <li><a href="#gallery">ギャラリー</a></li>
+          <li><a href="#message">店主</a></li>
+          <li><a href="#access">アクセス</a></li>
+          <li><a href="#hours">営業時間</a></li>
+          <li><a href="#reserve">予約</a></li>
+        </ul>
+      </nav>
+      <!-- ▼ ここを書き換え：パソコンの画面で右上に出る電話ボタン。tel: のうしろも同じ番号に -->
+      <a class="button header-tel" href="tel:000-0000-0000"><svg class="button-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M6.6 2.8c.6-.4 1.4-.3 1.9.3l2.1 2.8c.4.6.4 1.3-.1 1.8L9.2 9.2c1.1 2.3 3.2 4.4 5.6 5.6l1.5-1.4c.5-.5 1.2-.5 1.8-.1l2.8 2.1c.6.5.7 1.3.3 1.9l-1.3 2c-.6.9-1.7 1.4-2.8 1.1C10.4 19 5 13.6 3.6 6.9c-.2-1.1.2-2.2 1.1-2.8z"/></svg><span>000-0000-0000</span></a>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ===== ① ヒーロー（ページのいちばん上） ===== -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <!-- ▼ ここを書き換え：場所や業種のひとこと -->
+          <p class="hero-eyebrow">見本駅から徒歩5分・自家焙煎の喫茶店</p>
+          <!-- ▼ ここを書き換え：キャッチコピー。<br> は改行です。スマホで長すぎるときは消してください -->
+          <h1 class="hero-title" id="hero-title">朝の一杯から、<br>夕方のひと休みまで。</h1>
+          <!-- ▼ ここを書き換え：お店の紹介文（2行くらい） -->
+          <p class="hero-lead">自家焙煎のコーヒーと、毎朝焼くトーストの小さな店です。おひとりでも、ふらっとどうぞ。</p>
+          <div class="hero-actions">
+            <a class="button" href="#reserve">予約・お問い合わせ</a>
+            <a class="button button-outline" href="#menu">メニューを見る</a>
+          </div>
+          <!-- ▼ ここを書き換え：営業時間と定休日の要約。くわしくは「営業時間」セクションに書きます -->
+          <dl class="hero-facts">
+            <div><dt>営業時間</dt><dd>8:00〜18:00（土日祝 9:00〜19:00）</dd></div>
+            <div><dt>定休日</dt><dd>毎週水曜日・第3火曜日</dd></div>
+          </dl>
+        </div>
+        <!-- ▼ 画像の差し替え：images/hero.svg を自分の写真に。alt には写真の説明を書きます（推奨 1200×1500px、縦長 4:5） -->
+        <figure class="hero-media">
+          <img src="images/hero.svg" width="800" height="1000" alt="カウンターに置いたカフェラテとトーストのイラスト（サンプル画像）">
+        </figure>
+      </div>
+    </section>
+
+    <!-- ===== ② こだわり ===== -->
+    <section class="section section-alt" id="points" aria-labelledby="points-title">
+      <div class="container">
+        <div class="section-head is-center">
+          <span class="section-label">Our Policy</span>
+          <!-- ▼ ここを書き換え：見出しと、その下の短い説明 -->
+          <h2 class="section-title" id="points-title">SAMPLE COFFEEの、3つのこだわり</h2>
+          <p class="section-lead">特別なことはしていません。毎日同じことを、ていねいに続けています。</p>
+        </div>
+        <!-- 1つの <li> が1項目です。増やすときは <li> から </li> までをコピーします（3つか6つが、きれいに並びます） -->
+        <ol class="points">
+          <li class="point">
+            <span class="point-num" aria-hidden="true">01</span>
+            <h3>豆は店で、少しずつ焼く</h3>
+            <p>焙煎は週に3回、少量ずつ。焼いてから1週間以内の豆だけを使います。</p>
+          </li>
+          <li class="point">
+            <span class="point-num" aria-hidden="true">02</span>
+            <h3>パンは毎朝、近くの工房から</h3>
+            <p>トーストとサンドイッチの食パンは、朝いちばんに届いたものです。</p>
+          </li>
+          <li class="point">
+            <span class="point-num" aria-hidden="true">03</span>
+            <h3>ひとりで過ごしやすい席</h3>
+            <p>窓ぎわのカウンター席は、読書や考えごとにちょうどいい明るさです。</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===== ③ メニューと料金 ===== -->
+    <section class="section" id="menu" aria-labelledby="menu-title">
+      <div class="container">
+        <div class="section-head is-center">
+          <span class="section-label">Menu &amp; Price</span>
+          <h2 class="section-title" id="menu-title">メニュー</h2>
+          <p class="section-lead">価格はすべて税込です。テイクアウトもできます。</p>
+        </div>
+        <!--
+          ▼ ここを書き換え：メニュー
+          ・<div class="menu-group"> ひとつが、1つの区分（見出しつきの枠）です。
+          ・<li class="menu-item"> から </li> までが1品です。コピーすると増やせます。
+          ・menu-name が品名、menu-desc が短い説明（いらなければ <p class="menu-desc">…</p> を消す）、menu-price が価格です。
+        -->
+        <div class="menu-groups">
+          <div class="menu-group">
+            <h3>コーヒー</h3>
+            <ul>
+              <li class="menu-item">
+                <div class="menu-row"><span class="menu-name">ブレンド</span><span class="menu-price">¥500</span></div>
+                <p class="menu-desc">中煎りで、毎日飲めるやさしい味</p>
+              </li>
+              <li class="menu-item">
+                <div class="menu-row"><span class="menu-name">深煎りブレンド</span><span class="menu-price">¥550</span></div>
+                <p class="menu-desc">苦みとコクをしっかり</p>
+              </li>
+              <li class="menu-item">
+                <div class="menu-row"><span class="menu-name">カフェオレ</span><span class="menu-price">¥600</span></div>
+                <p class="menu-desc">温めた牛乳をたっぷり</p>
+              </li>
+              <li class="menu-item">
+                <div class="menu-row"><span class="menu-name">水出しアイスコーヒー</span><span class="menu-price">¥550</span></div>
+                <p class="menu-desc">夏季限定</p>
+              </li>
+            </ul>
+          </div>
+          <div class="menu-group">
+            <h3>フード・セット</h3>
+            <ul>
+              <li class="menu-item">
+                <div class="menu-row"><span class="menu-name">バタートースト</span><span class="menu-price">¥400</span></div>
+                <p class="menu-desc">厚切り。はちみつ追加 +¥100</p>
+              </li>
+              <li class="menu-item">
+                <div class="menu-row"><span class="menu-name">たまごサンド</span><span class="menu-price">¥750</span></div>
+                <p class="menu-desc">ふんわり厚焼き玉子</p>
+              </li>
+              <li class="menu-item">
+                <div class="menu-row"><span class="menu-name">本日のケーキ</span><span class="menu-price">¥480</span></div>
+                <p class="menu-desc">内容は店頭でご確認ください</p>
+              </li>
+              <li class="menu-item">
+                <div class="menu-row"><span class="menu-name">モーニングセット</span><span class="menu-price">+¥200</span></div>
+                <p class="menu-desc">11時まで。ドリンク代にプラス</p>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <p class="note">※ 掲載しているメニュー、価格はサンプルです。</p>
+      </div>
+    </section>
+
+    <!-- ===== ④ ギャラリー ===== -->
+    <section class="section section-alt" id="gallery" aria-labelledby="gallery-title">
+      <div class="container">
+        <div class="section-head is-center">
+          <span class="section-label">Gallery</span>
+          <h2 class="section-title" id="gallery-title">店内とメニュー</h2>
+        </div>
+        <!--
+          ▼ 画像の差し替え：images/gallery-01.svg 〜 gallery-06.svg を自分の写真に置き換えます（推奨 1200×1200px、正方形）。
+          ・JPG に変えるときは、src="images/gallery-01.svg" の拡張子も .jpg に変えてください。
+          ・alt="…" には、写真に写っているものを短く書きます。figcaption は写真の下に出る説明です。
+          ・枚数を変えるときは <li> から </li> までを消す／コピーします（スマホは2列、パソコンは3列で並びます）。
+        -->
+        <ul class="gallery">
+          <li>
+            <figure>
+              <img src="images/gallery-01.svg" width="800" height="800" loading="lazy" alt="ハートの模様を描いたカフェラテのイラスト（サンプル画像）">
+              <figcaption>ハートの模様のカフェラテ</figcaption>
+            </figure>
+          </li>
+          <li>
+            <figure>
+              <img src="images/gallery-02.svg" width="800" height="800" loading="lazy" alt="ドリッパーでコーヒーを淹れているイラスト（サンプル画像）">
+              <figcaption>一杯ずつハンドドリップ</figcaption>
+            </figure>
+          </li>
+          <li>
+            <figure>
+              <img src="images/gallery-03.svg" width="800" height="800" loading="lazy" alt="白いお皿にのせたたまごサンドのイラスト（サンプル画像）">
+              <figcaption>人気のたまごサンド</figcaption>
+            </figure>
+          </li>
+          <li>
+            <figure>
+              <img src="images/gallery-04.svg" width="800" height="800" loading="lazy" alt="いちごをのせたショートケーキのイラスト（サンプル画像）">
+              <figcaption>週末のショートケーキ</figcaption>
+            </figure>
+          </li>
+          <li>
+            <figure>
+              <img src="images/gallery-05.svg" width="800" height="800" loading="lazy" alt="焙煎したコーヒー豆のイラスト（サンプル画像）">
+              <figcaption>焼きたての豆</figcaption>
+            </figure>
+          </li>
+          <li>
+            <figure>
+              <img src="images/gallery-06.svg" width="800" height="800" loading="lazy" alt="窓ぎわのテーブル席のイラスト（サンプル画像）">
+              <figcaption>窓ぎわのテーブル席</figcaption>
+            </figure>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== ⑤ 店主メッセージ ===== -->
+    <section class="section" id="message" aria-labelledby="message-title">
+      <div class="container owner-grid">
+        <!-- ▼ 画像の差し替え：images/owner.svg を店主の写真に（推奨 800×800px、正方形） -->
+        <figure class="owner-photo">
+          <img src="images/owner.svg" width="800" height="800" loading="lazy" alt="店主の似顔絵のイラスト（サンプル画像）">
+        </figure>
+        <div class="owner-text">
+          <span class="section-label">Message</span>
+          <h2 class="section-title" id="message-title">店主から</h2>
+          <!-- ▼ ここを書き換え：メッセージ。<p> から </p> までが1段落です -->
+          <div class="section-lead">
+            <p>会社員をしながら、休みの日にコーヒーを焼いていました。「この豆を、近所の人に飲んでもらいたい」と思ったのが、この店のはじまりです。</p>
+            <p>朝は通勤前の一杯を、午後はゆっくり本を読む時間を。毎日のどこかに、この店の席があればうれしいです。</p>
+          </div>
+          <!-- ▼ ここを書き換え：肩書きと名前 -->
+          <p class="owner-sign"><small>店主・焙煎担当</small>見本 一郎</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ⑥ アクセス ===== -->
+    <section class="section section-alt" id="access" aria-labelledby="access-title">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-label">Access</span>
+          <h2 class="section-title" id="access-title">アクセス</h2>
+        </div>
+        <div class="access-grid">
+          <!--
+            ▼ 地図の差し替え（Googleマップ）
+            1. パソコンで Google マップを開き、お店を検索します。
+            2. お店の情報にある「共有」を押し、「地図を埋め込む」タブを選びます。
+            3. 「HTML をコピー」を押します。<iframe src="https://www.google.com/maps/embed?..." …></iframe> がコピーされます。
+            4. 下の <div class="map"> の中にある <img …> と <p class="map-label">…</p> の2つを消し、
+               そこにコピーした <iframe …></iframe> を貼り付けます。
+            5. 貼った iframe の中に title="地図" を書き足すと、読み上げソフトにも分かりやすくなります。
+            width と height の数字はそのままで大丈夫です（CSS で枠いっぱいに広がります）。
+          -->
+          <div class="map">
+            <img class="map-placeholder" src="images/map-placeholder.svg" width="1200" height="825" alt="">
+            <p class="map-label">ここに Google マップを貼り付けます</p>
+          </div>
+          <!-- ▼ ここを書き換え：住所や行き方。<div> から </div> までが1行です -->
+          <dl class="info-list">
+            <div><dt>住所</dt><dd>〒000-0000<br>〇〇県〇〇市サンプル町1-2-3 見本ビル1階</dd></div>
+            <div><dt>最寄り駅</dt><dd>サンプル線「見本駅」東口から徒歩5分</dd></div>
+            <div><dt>駐車場</dt><dd>ありません。近くのコインパーキングをご利用ください</dd></div>
+            <div><dt>席数</dt><dd>カウンター4席・テーブル12席</dd></div>
+            <div><dt>電話</dt><dd><a href="tel:000-0000-0000">000-0000-0000</a></dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ⑦ 営業時間・定休日 ===== -->
+    <section class="section" id="hours" aria-labelledby="hours-title">
+      <div class="container hours-wrap">
+        <div class="section-head is-center">
+          <span class="section-label">Hours</span>
+          <h2 class="section-title" id="hours-title">営業時間・定休日</h2>
+        </div>
+        <!-- ▼ ここを書き換え：曜日と時間。<tr> から </tr> までが1行です。休みの行は class="is-closed" で色が変わります -->
+        <table class="hours-table">
+          <caption>祝日の前日も通常どおり営業します。</caption>
+          <thead>
+            <tr><th scope="col">曜日</th><th scope="col">時間</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">月・火・木・金</th><td>8:00〜18:00（L.O. 17:30）</td></tr>
+            <tr><th scope="row">土・日・祝日</th><td>9:00〜19:00（L.O. 18:30）</td></tr>
+            <tr><th scope="row">水曜日</th><td class="is-closed">定休日</td></tr>
+          </tbody>
+        </table>
+        <!-- ▼ ここを書き換え：定休日と、臨時休業のお知らせ方法 -->
+        <p class="closed-days"><strong>定休日</strong>　毎週水曜日、第3火曜日<br>臨時休業はInstagramでお知らせします。</p>
+      </div>
+    </section>
+
+    <!-- ===== ⑧ 予約・問い合わせ（サーバー不要。電話・LINE・Instagramへのリンクだけです） ===== -->
+    <section class="section section-alt" id="reserve" aria-labelledby="reserve-title">
+      <div class="container">
+        <div class="reserve-panel">
+          <span class="section-label">Reservation</span>
+          <h2 class="section-title" id="reserve-title">席の予約・お問い合わせ</h2>
+          <p class="section-lead">4名さま以上のご来店や、貸切のご相談はお電話かLINEでどうぞ。</p>
+          <!--
+            ▼ ここを書き換え：電話番号（2か所）
+            href="tel:000-0000-0000" の数字と、画面に出る数字の両方を、お店の番号に変えます。
+            スマホで押すと、電話をかける画面が開きます。
+          -->
+          <a class="reserve-tel" href="tel:000-0000-0000">
+            <span class="reserve-tel-label">お電話でのご予約</span>
+            <span class="reserve-tel-number">000-0000-0000</span>
+            <span class="reserve-tel-hours">受付 8:00〜17:00（水曜日を除く）</span>
+          </a>
+          <div class="reserve-buttons">
+            <!-- ▼ ここを書き換え：href="…" を LINE公式アカウントの友だち追加URL（https://lin.ee/… など） に -->
+            <a class="button button-on-dark" href="https://example.com/your-line-url" target="_blank" rel="noopener"><svg class="button-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M4 5h16v11H10l-4 3.5V16H4z"/><path stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M8 9.5h8M8 12.5h5"/></svg><span>LINEで予約・相談</span></a>
+            <!-- ▼ ここを書き換え：href="…" を InstagramのプロフィールURL（https://www.instagram.com/アカウント名/） に -->
+            <a class="button button-on-dark" href="https://example.com/your-instagram" target="_blank" rel="noopener"><svg class="button-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3.5" y="5" width="17" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M5 17l4.5-5 3 3.2 2.5-2.7L19 17z" fill="currentColor"/><circle cx="15.5" cy="9" r="1.6" fill="currentColor"/></svg><span>InstagramのDMで相談</span></a>
+          </div>
+          <!-- ▼ ここを書き換え：予約についての注意。不要なら <ul> から </ul> まで消します -->
+          <ul class="reserve-notes">
+            <li>混雑時は、ご予約のお客さまを優先してご案内します。</li>
+            <li>営業中はお電話に出られないことがあります。LINEなら、あとで必ずお返事します。</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ⑨ SNS ===== -->
+    <section class="section" id="sns" aria-labelledby="sns-title">
+      <div class="container">
+        <div class="section-head is-center">
+          <span class="section-label">Follow us</span>
+          <h2 class="section-title" id="sns-title">SNSでもお知らせしています</h2>
+        </div>
+        <!--
+          ▼ ここを書き換え：SNSのリンク
+          href="…" を自分のアカウントのURLに変えます。使わないSNSは <li> から </li> までを消してください。
+          アイコンは、このテンプレート用に描いた簡単な図形です（各サービスの公式ロゴではありません）。
+        -->
+        <ul class="sns-list">
+          <li class="sns-item">
+            <a href="https://example.com/your-instagram" target="_blank" rel="noopener">
+              <span class="sns-mark" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3.5" y="5" width="17" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M5 17l4.5-5 3 3.2 2.5-2.7L19 17z" fill="currentColor"/><circle cx="15.5" cy="9" r="1.6" fill="currentColor"/></svg></span>
+              <span><span class="sns-name">Instagram</span><span class="sns-desc">本日のケーキと、臨時休業のお知らせ</span></span>
+            </a>
+          </li>
+          <li class="sns-item">
+            <a href="https://example.com/your-line-url" target="_blank" rel="noopener">
+              <span class="sns-mark" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M4 5h16v11H10l-4 3.5V16H4z"/><path stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M8 9.5h8M8 12.5h5"/></svg></span>
+              <span><span class="sns-name">LINE公式アカウント</span><span class="sns-desc">友だち追加で、ドリンク50円引きのクーポン</span></span>
+            </a>
+          </li>
+          <li class="sns-item">
+            <a href="https://example.com/your-x" target="_blank" rel="noopener">
+              <span class="sns-mark" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M4 10v4h3l7 4V6L7 10z"/><path stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M17.5 9.5a3.5 3.5 0 0 1 0 5"/></svg></span>
+              <span><span class="sns-name">X（旧Twitter）</span><span class="sns-desc">焙煎した豆の入荷情報</span></span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== ⑩ フッター ===== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <!-- ▼ ここを書き換え：店名と住所、営業時間 -->
+          <p class="footer-name">SAMPLE COFFEE</p>
+          <p class="footer-info">〒000-0000 〇〇県〇〇市サンプル町1-2-3 見本ビル1階<br>営業時間 8:00〜18:00（土日祝 9:00〜19:00）／定休日 水曜日<br>TEL <a href="tel:000-0000-0000">000-0000-0000</a></p>
+        </div>
+        <ul class="footer-links">
+          <li><a href="#reserve">ご予約</a></li>
+          <li><a href="#access">アクセス</a></li>
+          <li><a href="#top">ページの先頭へ</a></li>
+        </ul>
+      </div>
+      <!-- ▼ ここを書き換え：著作権の表示（年と店名） -->
+      <p class="copyright"><small>&copy; 2026 SAMPLE COFFEE</small></p>
+    </div>
+  </footer>
+
+  <!--
+    ===== スマホの画面下に固定される「電話」「LINE」ボタン =====
+    パソコンの幅では表示されません。href は上の予約セクションと同じものに書き換えてください。
+    いらないときは、この <div class="cta-bar"> から </div> までを消し、css/style.css の --cta-bar-height を 0px にします。
+  -->
+  <div class="cta-bar">
+    <a class="button" href="tel:000-0000-0000"><svg class="button-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M6.6 2.8c.6-.4 1.4-.3 1.9.3l2.1 2.8c.4.6.4 1.3-.1 1.8L9.2 9.2c1.1 2.3 3.2 4.4 5.6 5.6l1.5-1.4c.5-.5 1.2-.5 1.8-.1l2.8 2.1c.6.5.7 1.3.3 1.9l-1.3 2c-.6.9-1.7 1.4-2.8 1.1C10.4 19 5 13.6 3.6 6.9c-.2-1.1.2-2.2 1.1-2.8z"/></svg><span>電話する</span></a>
+    <a class="button button-outline" href="https://example.com/your-line-url" target="_blank" rel="noopener"><svg class="button-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M4 5h16v11H10l-4 3.5V16H4z"/><path stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M8 9.5h8M8 12.5h5"/></svg><span>LINEで予約</span></a>
+  </div>
+</body>
+</html>

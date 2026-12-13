@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000" role="img">
+<title>施術ベッドと窓がある明るい施術室のイラスト</title>
+<rect width="800" height="1000" fill="#f3f7f5"/>
+<rect x="420" y="110" width="280" height="380" rx="8" fill="#a9cdc3"/>
+<path d="M560 110 v380 M420 300 h280" stroke="#ffffff" stroke-width="12"/>
+<path d="M440 130 l120 120 M580 330 l100 100" stroke="#ffffff" stroke-width="10" opacity=".6"/>
+<rect y="740" width="800" height="260" fill="#c9a46e"/>
+<rect x="60" y="600" width="560" height="70" rx="22" fill="#1d6b62"/>
+<rect x="60" y="580" width="560" height="40" rx="18" fill="#ffffff"/>
+<rect x="80" y="560" width="140" height="34" rx="16" fill="#e8d6b5"/>
+<path d="M110 670 v150 M570 670 v150 M110 760 h460" stroke="#1d2b2a" stroke-width="16"/>
+<rect x="360" y="555" width="180" height="30" rx="8" fill="#a9cdc3"/>
+<path d="M652 740 l96 0 l-12 84 l-72 0 z" fill="#ffffff"/><line x1="700" y1="740" x2="671.2" y2="701.6" stroke="#2f8a7e" stroke-width="3.6"/><ellipse cx="664" cy="692" rx="16.8" ry="38.4" transform="rotate(-40 664 692)" fill="#2f8a7e"/><line x1="700" y1="740" x2="724" y2="687.2" stroke="#2f8a7e" stroke-width="3.6"/><ellipse cx="730" cy="674" rx="16.8" ry="38.4" transform="rotate(35 730 674)" fill="#1d6b62"/><line x1="700" y1="740" x2="690.4" y2="653.6" stroke="#2f8a7e" stroke-width="3.6"/><ellipse cx="688" cy="632" rx="16.8" ry="38.4" transform="rotate(-10 688 632)" fill="#1d6b62"/><line x1="700" y1="740" x2="733.6" y2="644" stroke="#2f8a7e" stroke-width="3.6"/><ellipse cx="742" cy="620" rx="16.8" ry="38.4" transform="rotate(25 742 620)" fill="#2f8a7e"/><line x1="700" y1="740" x2="661.6" y2="634.4" stroke="#2f8a7e" stroke-width="3.6"/><ellipse cx="652" cy="608" rx="16.8" ry="38.4" transform="rotate(-35 652 608)" fill="#2f8a7e"/><line x1="700" y1="740" x2="704.8" y2="605.6" stroke="#2f8a7e" stroke-width="3.6"/><ellipse cx="706" cy="572" rx="16.8" ry="38.4" transform="rotate(5 706 572)" fill="#2f8a7e"/>
+<rect x="90" y="250" width="220" height="150" rx="8" fill="#ffffff"/>
+<path d="M120 300 h160 M120 340 h120" stroke="#a9cdc3" stroke-width="10" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!--
+    小さなお店の1ページHPテンプレート（整体院デザイン）
+    ------------------------------------------------------------
+    ・「ここを書き換え」と書いてあるコメントの近くが、編集するところです。
+    ・店名、住所、電話番号、メニュー、価格は、すべて架空のサンプルです。
+    ・< と > で囲まれた部分（タグ）は消さず、そのあいだの文字だけを書き換えてください。
+    ・保存するときの文字コードは UTF-8 にしてください。
+    ・くわしい手順は、同梱の「はじめにお読みください.txt」と README.md にあります。
+  -->
+
+  <!-- ▼ ここを書き換え：ブラウザのタブと検索結果に出る題名（店名｜業種（場所）の形がおすすめ） -->
+  <title>サンプル整体院｜完全予約制の整体院（見本駅南口から徒歩4分）</title>
+  <!-- ▼ ここを書き換え：検索結果に出る説明文。120字前後が目安 -->
+  <meta name="description" content="見本駅南口から徒歩4分、完全予約制のサンプル整体院。初回の流れ、料金、受付時間、アクセス、ご予約はこちら。">
+  <meta name="theme-color" content="#f3f6f4">
+  <meta name="color-scheme" content="light">
+  <meta name="format-detection" content="telephone=no">
+
+  <!--
+    ▼ SNSでシェアされたときの表示（OGP）
+    公開するときは、下の https://example.com/ を、自分のサイトのアドレスに書き換えてください。
+    （og:url、og:image、twitter:image、canonical、構造化データの url と image）
+  -->
+  <meta property="og:site_name" content="サンプル整体院">
+  <meta property="og:title" content="サンプル整体院｜完全予約制の整体院（見本駅南口から徒歩4分）">
+  <meta property="og:description" content="見本駅南口から徒歩4分、完全予約制のサンプル整体院。初回の流れ、料金、受付時間、アクセス、ご予約はこちら。">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:url" content="https://overrock-works.github.io/sb-shop-hp-template-demo/seitai/">
+  <meta property="og:image" content="https://overrock-works.github.io/sb-shop-hp-template-demo/seitai/images/ogp.png">
+  <meta property="og:image:alt" content="サンプル整体院 のイメージ画像">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="サンプル整体院｜完全予約制の整体院（見本駅南口から徒歩4分）">
+  <meta name="twitter:description" content="見本駅南口から徒歩4分、完全予約制のサンプル整体院。初回の流れ、料金、受付時間、アクセス、ご予約はこちら。">
+  <meta name="twitter:image" content="https://overrock-works.github.io/sb-shop-hp-template-demo/seitai/images/ogp.png">
+  <link rel="canonical" href="https://overrock-works.github.io/sb-shop-hp-template-demo/seitai/">
+  <meta name="robots" content="noindex">
+
+  <!--
+    ▼ 検索エンジン向けのお店の情報（構造化データ）
+    画面に書いた内容と同じになるように、name（店名）、telephone（電話番号）、address（住所）、
+    openingHoursSpecification（営業日と時間。曜日は英語のまま）を書き換えてください。
+    よく分からなければ、この <script> から </script> までを丸ごと消しても、ページの表示には影響しません。
+  -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HealthAndBeautyBusiness",
+    "name": "サンプル整体院",
+    "description": "見本駅南口から徒歩4分、完全予約制のサンプル整体院。初回の流れ、料金、受付時間、アクセス、ご予約はこちら。",
+    "url": "https://example.com/",
+    "image": "https://example.com/images/ogp.png",
+    "telephone": "000-0000-0000",
+    "priceRange": "¥4,400〜¥29,700",
+    "address": {
+      "@type": "PostalAddress",
+      "postalCode": "000-0000",
+      "addressRegion": "〇〇県",
+      "addressLocality": "〇〇市",
+      "streetAddress": "サンプル町7-8-9 見本ビル1階",
+      "addressCountry": "JP"
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Friday"
+        ],
+        "opens": "09:00",
+        "closes": "20:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Thursday"
+        ],
+        "opens": "09:00",
+        "closes": "12:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Saturday"
+        ],
+        "opens": "09:00",
+        "closes": "17:00"
+      }
+    ],
+    "sameAs": [
+      "https://www.instagram.com/example/"
+    ]
+  }
+  </script>
+
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <!-- Google Fonts（書体）の読み込み。使わないときは、この3行を消してください。端末の書体で表示されます -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <!-- デモ用の帯（デモ表示）。商品版にはありません -->
+  <style>
+    .demo-banner{box-sizing:border-box;margin:0;padding:8px 16px;background:#2b2b2b;color:#fff;font-family:"Noto Sans JP","Hiragino Sans","Yu Gothic","Meiryo",sans-serif;font-size:13px;line-height:1.6;text-align:center;letter-spacing:.02em;border-bottom:2px solid #f0b36a}
+    .demo-banner strong{display:inline-block;margin-right:.6em;padding:0 .6em;border-radius:3px;background:#f0b36a;color:#2b2b2b;font-weight:700;white-space:nowrap}
+    @media (max-width:479px){.demo-banner{font-size:12px;padding:6px 12px}}
+  </style>
+</head>
+<body id="top">
+  <div class="demo-banner" role="note" style="box-sizing:border-box;margin:0;padding:8px 16px;background:#2b2b2b;color:#fff;font-size:13px;line-height:1.6;text-align:center;border-bottom:2px solid #f0b36a"><strong style="display:inline-block;margin-right:.6em;padding:0 .6em;border-radius:3px;background:#f0b36a;color:#2b2b2b">デモ表示</strong>これは「小さなお店の1ページHP<span style="white-space:nowrap">テンプレート</span>」の見本です。掲載中の店名・住所・電話番号は架空です</div>
+  <a class="skip-link" href="#main">本文へスキップ</a>
+
+  <!-- ===== ヘッダー（店名とページ内リンク） ===== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <!-- ▼ ここを書き換え：店名と、その下の小さな説明 -->
+      <a class="brand" href="#top">
+        <span class="brand-name">サンプル整体院</span>
+        <span class="brand-type">完全予約制の整体院</span>
+      </a>
+      <nav class="site-nav" aria-label="ページ内">
+        <!-- ページ内のリンク。使わないセクションを消したら、ここの行も消してください -->
+        <ul>
+          <li><a href="#points">こだわり</a></li>
+          <li><a href="#menu">料金</a></li>
+          <li><a href="#gallery">ギャラリー</a></li>
+          <li><a href="#message">院長</a></li>
+          <li><a href="#access">アクセス</a></li>
+          <li><a href="#hours">受付時間</a></li>
+          <li><a href="#reserve">予約</a></li>
+        </ul>
+      </nav>
+      <!-- ▼ ここを書き換え：パソコンの画面で右上に出る電話ボタン。tel: のうしろも同じ番号に -->
+      <a class="button header-tel" href="tel:000-0000-0000"><svg class="button-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M6.6 2.8c.6-.4 1.4-.3 1.9.3l2.1 2.8c.4.6.4 1.3-.1 1.8L9.2 9.2c1.1 2.3 3.2 4.4 5.6 5.6l1.5-1.4c.5-.5 1.2-.5 1.8-.1l2.8 2.1c.6.5.7 1.3.3 1.9l-1.3 2c-.6.9-1.7 1.4-2.8 1.1C10.4 19 5 13.6 3.6 6.9c-.2-1.1.2-2.2 1.1-2.8z"/></svg><span>000-0000-0000</span></a>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ===== ① ヒーロー（ページのいちばん上） ===== -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <!-- ▼ ここを書き換え：場所や業種のひとこと -->
+          <p class="hero-eyebrow">見本駅南口から徒歩4分・完全予約制の整体院</p>
+          <!-- ▼ ここを書き換え：キャッチコピー。<br> は改行です。スマホで長すぎるときは消してください -->
+          <h1 class="hero-title" id="hero-title">つらい場所だけでなく、<br>からだ全体を見ます。</h1>
+          <!-- ▼ ここを書き換え：お店の紹介文（2行くらい） -->
+          <p class="hero-lead">肩こりや腰の重さ、長時間のデスクワークの疲れに。おひとりずつ時間をとり、お話を伺うところから始めます。</p>
+          <div class="hero-actions">
+            <a class="button" href="#reserve">予約・相談する</a>
+            <a class="button button-outline" href="#menu">料金を見る</a>
+          </div>
+          <!-- ▼ ここを書き換え：営業時間と定休日の要約。くわしくは「営業時間」セクションに書きます -->
+          <dl class="hero-facts">
+            <div><dt>受付時間</dt><dd>9:00〜12:00／15:00〜20:00</dd></div>
+            <div><dt>休診日</dt><dd>日曜・祝日、木曜午後</dd></div>
+          </dl>
+        </div>
+        <!-- ▼ 画像の差し替え：images/hero.svg を自分の写真に。alt には写真の説明を書きます（推奨 1200×1500px、縦長 4:5） -->
+        <figure class="hero-media">
+          <img src="images/hero.svg" width="800" height="1000" alt="施術ベッドと窓がある明るい施術室のイラスト（サンプル画像）">
+        </figure>
+      </div>
+    </section>
+
+    <!-- ===== ② こだわり ===== -->
+    <section class="section section-alt" id="points" aria-labelledby="points-title">
+      <div class="container">
+        <div class="section-head is-center">
+          <span class="section-label">Our Policy</span>
+          <!-- ▼ ここを書き換え：見出しと、その下の短い説明 -->
+          <h2 class="section-title" id="points-title">当院が大切にしていること</h2>
+          <p class="section-lead">はじめての方が安心して来られるように、3つのことを続けています。</p>
+        </div>
+        <!-- 1つの <li> が1項目です。増やすときは <li> から </li> までをコピーします（3つか6つが、きれいに並びます） -->
+        <ol class="points">
+          <li class="point">
+            <span class="point-num" aria-hidden="true">01</span>
+            <h3>最初に、しっかりお話を伺います</h3>
+            <p>初回は20分ほど時間をとり、生活や仕事の様子、気になる場所を伺います。</p>
+          </li>
+          <li class="point">
+            <span class="point-num" aria-hidden="true">02</span>
+            <h3>完全予約制・個室で施術</h3>
+            <p>待ち時間はほとんどありません。ほかの方と顔を合わせない個室です。</p>
+          </li>
+          <li class="point">
+            <span class="point-num" aria-hidden="true">03</span>
+            <h3>家でできるセルフケアも</h3>
+            <p>施術のあとに、自宅で続けやすいストレッチを1つだけお伝えします。</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===== ③ メニューと料金 ===== -->
+    <section class="section" id="menu" aria-labelledby="menu-title">
+      <div class="container">
+        <div class="section-head is-center">
+          <span class="section-label">Menu &amp; Price</span>
+          <h2 class="section-title" id="menu-title">メニューと料金</h2>
+          <p class="section-lead">価格はすべて税込です。回数券は、ご本人さまのみお使いいただけます。</p>
+        </div>
+        <!--
+          ▼ ここを書き換え：メニュー
+          ・<div class="menu-group"> ひとつが、1つの区分（見出しつきの枠）です。
+          ・<li class="menu-item"> から </li> までが1品です。コピーすると増やせます。
+          ・menu-name が品名、menu-desc が短い説明（いらなければ <p class="menu-desc">…</p> を消す）、menu-price が価格です。
+        -->
+        <div class="menu-groups">
+          <div class="menu-group">
+            <h3>はじめての方</h3>
+            <ul>
+              <li class="menu-item">
+                <div class="menu-row"><span class="menu-name">初回コース（60分）</span><span class="menu-price">¥6,600</span></div>
+                <p class="menu-desc">カウンセリング・姿勢チェック込み</p>
+              </li>
+              <li class="menu-item">
+                <div class="menu-row"><span class="menu-name">初回お試し（40分）</span><span class="menu-price">¥4,400</span></div>
+                <p class="menu-desc">平日の午前のみ</p>
+              </li>
+            </ul>
+          </div>
+          <div class="menu-group">
+            <h3>2回目以降</h3>
+            <ul>
+              <li class="menu-item">
+                <div class="menu-row"><span class="menu-name">整体 40分</span><span class="menu-price">¥4,950</span></div>
+                <p class="menu-desc">気になる部分を中心に</p>
+              </li>
+              <li class="menu-item">
+                <div class="menu-row"><span class="menu-name">整体 60分</span><span class="menu-price">¥6,600</span></div>
+                <p class="menu-desc">からだ全体をじっくり</p>
+              </li>
+              <li class="menu-item">
+                <div class="menu-row"><span class="menu-name">回数券 5回分（60分）</span><span class="menu-price">¥29,700</span></div>
+                <p class="menu-desc">有効期限 6か月</p>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <p class="note">※ 掲載しているメニュー、価格はサンプルです。施術の感じ方には個人差があります。</p>
+      </div>
+    </section>
+
+    <!-- ===== ④ ギャラリー ===== -->
+    <section class="section section-alt" id="gallery" aria-labelledby="gallery-title">
+      <div class="container">
+        <div class="section-head is-center">
+          <span class="section-label">Gallery</span>
+          <h2 class="section-title" id="gallery-title">院内の様子</h2>
+        </div>
+        <!--
+          ▼ 画像の差し替え：images/gallery-01.svg 〜 gallery-06.svg を自分の写真に置き換えます（推奨 1200×1200px、正方形）。
+          ・JPG に変えるときは、src="images/gallery-01.svg" の拡張子も .jpg に変えてください。
+          ・alt="…" には、写真に写っているものを短く書きます。figcaption は写真の下に出る説明です。
+          ・枚数を変えるときは <li> から </li> までを消す／コピーします（スマホは2列、パソコンは3列で並びます）。
+        -->
+        <ul class="gallery">
+          <li>
+            <figure>
+              <img src="images/gallery-01.svg" width="800" height="800" loading="lazy" alt="白いシーツを敷いた施術ベッドのイラスト（サンプル画像）">
+              <figcaption>施術ベッド</figcaption>
+            </figure>
+          </li>
+          <li>
+            <figure>
+              <img src="images/gallery-02.svg" width="800" height="800" loading="lazy" alt="そっと差し出した両手のイラスト（サンプル画像）">
+              <figcaption>手でていねいに</figcaption>
+            </figure>
+          </li>
+          <li>
+            <figure>
+              <img src="images/gallery-03.svg" width="800" height="800" loading="lazy" alt="受付カウンターと問診票のイラスト（サンプル画像）">
+              <figcaption>受付と問診票</figcaption>
+            </figure>
+          </li>
+          <li>
+            <figure>
+              <img src="images/gallery-04.svg" width="800" height="800" loading="lazy" alt="たたんだタオルを重ねたイラスト（サンプル画像）">
+              <figcaption>清潔なタオル</figcaption>
+            </figure>
+          </li>
+          <li>
+            <figure>
+              <img src="images/gallery-05.svg" width="800" height="800" loading="lazy" alt="背骨をイメージした図形のイラスト（サンプル画像）">
+              <figcaption>姿勢のチェック</figcaption>
+            </figure>
+          </li>
+          <li>
+            <figure>
+              <img src="images/gallery-06.svg" width="800" height="800" loading="lazy" alt="椅子とテーブルがある待合室のイラスト（サンプル画像）">
+              <figcaption>待合スペース</figcaption>
+            </figure>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== ⑤ 店主メッセージ ===== -->
+    <section class="section" id="message" aria-labelledby="message-title">
+      <div class="container owner-grid">
+        <!-- ▼ 画像の差し替え：images/owner.svg を店主の写真に（推奨 800×800px、正方形） -->
+        <figure class="owner-photo">
+          <img src="images/owner.svg" width="800" height="800" loading="lazy" alt="院長の似顔絵のイラスト（サンプル画像）">
+        </figure>
+        <div class="owner-text">
+          <span class="section-label">Message</span>
+          <h2 class="section-title" id="message-title">院長から</h2>
+          <!-- ▼ ここを書き換え：メッセージ。<p> から </p> までが1段落です -->
+          <div class="section-lead">
+            <p>以前の私は、パソコン仕事で肩と腰をこわばらせていました。整体に通い、からだが軽くなった経験から、この仕事を選びました。</p>
+            <p>「こんなことで行っていいのかな」と迷っている方こそ、気軽にご相談ください。お話を伺ったうえで、ほかの専門機関をおすすめすることもあります。</p>
+          </div>
+          <!-- ▼ ここを書き換え：肩書きと名前 -->
+          <p class="owner-sign"><small>院長</small>見本 健</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ⑥ アクセス ===== -->
+    <section class="section section-alt" id="access" aria-labelledby="access-title">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-label">Access</span>
+          <h2 class="section-title" id="access-title">アクセス</h2>
+        </div>
+        <div class="access-grid">
+          <!--
+            ▼ 地図の差し替え（Googleマップ）
+            1. パソコンで Google マップを開き、お店を検索します。
+            2. お店の情報にある「共有」を押し、「地図を埋め込む」タブを選びます。
+            3. 「HTML をコピー」を押します。<iframe src="https://www.google.com/maps/embed?..." …></iframe> がコピーされます。
+            4. 下の <div class="map"> の中にある <img …> と <p class="map-label">…</p> の2つを消し、
+               そこにコピーした <iframe …></iframe> を貼り付けます。
+            5. 貼った iframe の中に title="地図" を書き足すと、読み上げソフトにも分かりやすくなります。
+            width と height の数字はそのままで大丈夫です（CSS で枠いっぱいに広がります）。
+          -->
+          <div class="map">
+            <img class="map-placeholder" src="images/map-placeholder.svg" width="1200" height="825" alt="">
+            <p class="map-label">ここに Google マップを貼り付けます</p>
+          </div>
+          <!-- ▼ ここを書き換え：住所や行き方。<div> から </div> までが1行です -->
+          <dl class="info-list">
+            <div><dt>住所</dt><dd>〒000-0000<br>〇〇県〇〇市サンプル町7-8-9 見本ビル1階</dd></div>
+            <div><dt>最寄り駅</dt><dd>サンプル線「見本駅」南口から徒歩4分</dd></div>
+            <div><dt>駐車場</dt><dd>2台（院の前）</dd></div>
+            <div><dt>お支払い</dt><dd>現金・QRコード決済</dd></div>
+            <div><dt>電話</dt><dd><a href="tel:000-0000-0000">000-0000-0000</a></dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ⑦ 営業時間・定休日 ===== -->
+    <section class="section" id="hours" aria-labelledby="hours-title">
+      <div class="container hours-wrap">
+        <div class="section-head is-center">
+          <span class="section-label">Hours</span>
+          <h2 class="section-title" id="hours-title">受付時間・休診日</h2>
+        </div>
+        <!--
+          ▼ ここを書き換え：曜日ごとの受付時間
+          ○（受付）×（休み）△（時間短縮）を書き換えます。<tr> から </tr> までが1つの時間帯です。
+          記号のすぐ右の <span class="visually-hidden">受付</span> は、画面には出ず、読み上げソフトだけが読む文字です。記号を変えたら、ここも合わせてください。
+        -->
+        <table class="hours-table hours-grid">
+          <caption>△ 土曜日の午後は 15:00〜17:00</caption>
+          <thead>
+            <tr><th scope="col">時間</th><th scope="col">月</th><th scope="col">火</th><th scope="col">水</th><th scope="col">木</th><th scope="col">金</th><th scope="col">土</th><th scope="col">日・祝</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">9:00〜12:00</th><td><span class="mark-open" aria-hidden="true">○</span><span class="visually-hidden">受付</span></td><td><span class="mark-open" aria-hidden="true">○</span><span class="visually-hidden">受付</span></td><td><span class="mark-open" aria-hidden="true">○</span><span class="visually-hidden">受付</span></td><td><span class="mark-open" aria-hidden="true">○</span><span class="visually-hidden">受付</span></td><td><span class="mark-open" aria-hidden="true">○</span><span class="visually-hidden">受付</span></td><td><span class="mark-open" aria-hidden="true">○</span><span class="visually-hidden">受付</span></td><td><span class="mark-closed" aria-hidden="true">×</span><span class="visually-hidden">休み</span></td></tr>
+            <tr><th scope="row">15:00〜20:00</th><td><span class="mark-open" aria-hidden="true">○</span><span class="visually-hidden">受付</span></td><td><span class="mark-open" aria-hidden="true">○</span><span class="visually-hidden">受付</span></td><td><span class="mark-open" aria-hidden="true">○</span><span class="visually-hidden">受付</span></td><td><span class="mark-closed" aria-hidden="true">×</span><span class="visually-hidden">休み</span></td><td><span class="mark-open" aria-hidden="true">○</span><span class="visually-hidden">受付</span></td><td><span class="mark-open" aria-hidden="true">△</span><span class="visually-hidden">時間短縮</span></td><td><span class="mark-closed" aria-hidden="true">×</span><span class="visually-hidden">休み</span></td></tr>
+          </tbody>
+        </table>
+        <!-- ▼ ここを書き換え：定休日と、臨時休業のお知らせ方法 -->
+        <p class="closed-days"><strong>休診日</strong>　日曜日・祝日、木曜日の午後<br>最終受付は、終了の60分前です。</p>
+      </div>
+    </section>
+
+    <!-- ===== ⑧ 予約・問い合わせ（サーバー不要。電話・LINE・Instagramへのリンクだけです） ===== -->
+    <section class="section section-alt" id="reserve" aria-labelledby="reserve-title">
+      <div class="container">
+        <div class="reserve-panel">
+          <span class="section-label">Reservation</span>
+          <h2 class="section-title" id="reserve-title">ご予約・ご相談</h2>
+          <p class="section-lead">完全予約制です。お電話かLINEでご予約ください。「こんな症状でも大丈夫？」というご相談だけでも構いません。</p>
+          <!--
+            ▼ ここを書き換え：電話番号（2か所）
+            href="tel:000-0000-0000" の数字と、画面に出る数字の両方を、お店の番号に変えます。
+            スマホで押すと、電話をかける画面が開きます。
+          -->
+          <a class="reserve-tel" href="tel:000-0000-0000">
+            <span class="reserve-tel-label">お電話でのご予約</span>
+            <span class="reserve-tel-number">000-0000-0000</span>
+            <span class="reserve-tel-hours">受付 9:00〜20:00（日曜・祝日を除く）</span>
+          </a>
+          <div class="reserve-buttons">
+            <!-- ▼ ここを書き換え：href="…" を LINE公式アカウントの友だち追加URL（https://lin.ee/… など） に -->
+            <a class="button button-on-dark" href="https://example.com/your-line-url" target="_blank" rel="noopener"><svg class="button-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M4 5h16v11H10l-4 3.5V16H4z"/><path stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M8 9.5h8M8 12.5h5"/></svg><span>LINEで予約・相談</span></a>
+            <!-- ▼ ここを書き換え：href="…" を InstagramのプロフィールURL（https://www.instagram.com/アカウント名/） に -->
+            <a class="button button-on-dark" href="https://example.com/your-instagram" target="_blank" rel="noopener"><svg class="button-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3.5" y="5" width="17" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M5 17l4.5-5 3 3.2 2.5-2.7L19 17z" fill="currentColor"/><circle cx="15.5" cy="9" r="1.6" fill="currentColor"/></svg><span>Instagramを見る</span></a>
+          </div>
+          <!-- ▼ ここを書き換え：予約についての注意。不要なら <ul> から </ul> まで消します -->
+          <ul class="reserve-notes">
+            <li>施術中はお電話に出られないことがあります。留守番電話にお名前とご用件をどうぞ。</li>
+            <li>動きやすい服装でお越しください。着替えもご用意しています。</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ⑨ SNS ===== -->
+    <section class="section" id="sns" aria-labelledby="sns-title">
+      <div class="container">
+        <div class="section-head is-center">
+          <span class="section-label">Follow us</span>
+          <h2 class="section-title" id="sns-title">SNSでもお知らせしています</h2>
+        </div>
+        <!--
+          ▼ ここを書き換え：SNSのリンク
+          href="…" を自分のアカウントのURLに変えます。使わないSNSは <li> から </li> までを消してください。
+          アイコンは、このテンプレート用に描いた簡単な図形です（各サービスの公式ロゴではありません）。
+        -->
+        <ul class="sns-list">
+          <li class="sns-item">
+            <a href="https://example.com/your-instagram" target="_blank" rel="noopener">
+              <span class="sns-mark" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3.5" y="5" width="17" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M5 17l4.5-5 3 3.2 2.5-2.7L19 17z" fill="currentColor"/><circle cx="15.5" cy="9" r="1.6" fill="currentColor"/></svg></span>
+              <span><span class="sns-name">Instagram</span><span class="sns-desc">自宅でできるストレッチを紹介しています</span></span>
+            </a>
+          </li>
+          <li class="sns-item">
+            <a href="https://example.com/your-line-url" target="_blank" rel="noopener">
+              <span class="sns-mark" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M4 5h16v11H10l-4 3.5V16H4z"/><path stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M8 9.5h8M8 12.5h5"/></svg></span>
+              <span><span class="sns-name">LINE公式アカウント</span><span class="sns-desc">ご予約と、空き状況のお知らせ</span></span>
+            </a>
+          </li>
+          <li class="sns-item">
+            <a href="https://example.com/your-x" target="_blank" rel="noopener">
+              <span class="sns-mark" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M4 10v4h3l7 4V6L7 10z"/><path stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M17.5 9.5a3.5 3.5 0 0 1 0 5"/></svg></span>
+              <span><span class="sns-name">X（旧Twitter）</span><span class="sns-desc">臨時休診のお知らせ</span></span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== ⑩ フッター ===== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <!-- ▼ ここを書き換え：店名と住所、営業時間 -->
+          <p class="footer-name">サンプル整体院</p>
+          <p class="footer-info">〒000-0000 〇〇県〇〇市サンプル町7-8-9 見本ビル1階<br>受付時間 9:00〜12:00／15:00〜20:00／休診日 日曜・祝日、木曜午後<br>TEL <a href="tel:000-0000-0000">000-0000-0000</a></p>
+        </div>
+        <ul class="footer-links">
+          <li><a href="#reserve">ご予約</a></li>
+          <li><a href="#access">アクセス</a></li>
+          <li><a href="#top">ページの先頭へ</a></li>
+        </ul>
+      </div>
+      <!-- ▼ ここを書き換え：著作権の表示（年と店名） -->
+      <p class="copyright"><small>&copy; 2026 サンプル整体院</small></p>
+    </div>
+  </footer>
+
+  <!--
+    ===== スマホの画面下に固定される「電話」「LINE」ボタン =====
+    パソコンの幅では表示されません。href は上の予約セクションと同じものに書き換えてください。
+    いらないときは、この <div class="cta-bar"> から </div> までを消し、css/style.css の --cta-bar-height を 0px にします。
+  -->
+  <div class="cta-bar">
+    <a class="button" href="tel:000-0000-0000"><svg class="button-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M6.6 2.8c.6-.4 1.4-.3 1.9.3l2.1 2.8c.4.6.4 1.3-.1 1.8L9.2 9.2c1.1 2.3 3.2 4.4 5.6 5.6l1.5-1.4c.5-.5 1.2-.5 1.8-.1l2.8 2.1c.6.5.7 1.3.3 1.9l-1.3 2c-.6.9-1.7 1.4-2.8 1.1C10.4 19 5 13.6 3.6 6.9c-.2-1.1.2-2.2 1.1-2.8z"/></svg><span>電話する</span></a>
+    <a class="button button-outline" href="https://example.com/your-line-url" target="_blank" rel="noopener"><svg class="button-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M4 5h16v11H10l-4 3.5V16H4z"/><path stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M8 9.5h8M8 12.5h5"/></svg><span>LINEで予約</span></a>
+  </div>
+</body>
+</html>
